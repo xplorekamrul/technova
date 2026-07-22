@@ -1,0 +1,7 @@
+.project-card {
+  transition: all 0.3s ease;
+}
+.filter-btn.active {
+  background-color: var(--accent-color) !important;
+  color: white !important;
+}

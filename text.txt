@@ -1,0 +1,15 @@
+technova-solutions/
+├── index.html
+├── about.html
+├── services.html
+├── portfolio.html
+├── contact.html
+└── assets/
+    ├── css/
+    │   ├── style.css
+    │   ├── about.css
+    │   ├── services.css
+    │   ├── portfolio.css
+    │   └── contact.css
+    └── js/
+        └── main.js

@@ -60,3 +60,60 @@ footer a {
 footer a:hover {
   color: #ffffff;
 }
+
+
+
+
+
+/* ------------------about css start ------------------- */
+/* Unique overrides for About Page */
+.about-hero {
+  background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+/* ------------------services css end ------------------- */
+.pricing-card {
+  transition: transform 0.3s ease;
+}
+.pricing-card:hover {
+  transform: translateY(-5px);
+}
+/* ------------------services css start ------------------- */
+
+/* ------------------portfolio css end ------------------- */
+.project-card {
+  transition: all 0.3s ease;
+}
+.filter-btn.active {
+  background-color: var(--accent-color) !important;
+  color: white !important;
+}
+
+/* ------------------portfolio css start ------------------- */
+
+/* ------------------Contact css end ------------------- */
+.map-placeholder {
+  min-height: 350px;
+  background-color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+/* ------------------Contact css start ------------------- */
+
+
+/* ------------------about css end ------------------- */
+
+/* ------------------about css start ------------------- */
+
+/* ------------------about css end ------------------- */
+
+/* ------------------about css start ------------------- */
+
+/* ------------------about css end ------------------- */
+
